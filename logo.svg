@@ -1,0 +1,19 @@
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="throughline logo">
+  <title>throughline</title>
+  <!-- warm neutral tile -->
+  <rect x="4" y="4" width="120" height="120" rx="26" fill="#f3ede2"/>
+  <rect x="4" y="4" width="120" height="120" rx="26" fill="none" stroke="#e0d6c5" stroke-width="2"/>
+
+  <!-- staggered schedule bars: two with slack (teal), one critical (terracotta) -->
+  <rect x="26" y="34" width="42" height="12" rx="6" fill="#4a9085"/>
+  <rect x="50" y="58" width="52" height="12" rx="6" fill="#c76140"/>
+  <rect x="34" y="82" width="34" height="12" rx="6" fill="#c9c0b1"/>
+
+  <!-- the through-line: a single path threading the start of each bar -->
+  <path d="M26 40 L50 40 Q56 40 56 46 L56 58 M56 70 L56 82 Q56 88 50 88 L34 88"
+        fill="none" stroke="#3a3630" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- nodes on the through-line -->
+  <circle cx="26" cy="40" r="5" fill="#3a3630"/>
+  <circle cx="56" cy="64" r="6" fill="#c76140" stroke="#f3ede2" stroke-width="2.5"/>
+  <circle cx="34" cy="88" r="5" fill="#3a3630"/>
+</svg>
